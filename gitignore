@@ -1,0 +1,36 @@
+# Vivado generated folders (these get recreated when you build)
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+.Xil/
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+webtalk*.jou
+webtalk*.log
+vivado*.jou
+vivado*.log
+vivado_pid*.str
+
+# Simulation output
+*.wdb
+*.vcd
+xsim.dir/
+
+# Bitstream and implementation outputs
+# (delete this block if you want to keep the .bit file in the repo for demos)
+*.bit
+*.bin
+*.dcp
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
