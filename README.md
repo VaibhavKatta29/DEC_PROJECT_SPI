@@ -2,7 +2,8 @@
 
 This is our term project for EC2L103 (Digital Electronic Circuits) at IIT Bhubaneswar. It's an SPI Master and two SPI Slaves written in Verilog, running on a Basys-3 FPGA board. The Master sends a 4-bit word to whichever Slave you pick and gets a 4-bit word back at the same time. Everything is shown on the board's LEDs, and the clock is slow enough (about 1 Hz) that you can actually watch it happen.
 
-Made by Vaibhav Katta (25EC01049) and Maddela Sai Saketh Reddy (25EC01020), under Dr. Srinivas Boppu. The full report is `DEC_PROJECT_REPORT.docx`.
+Team: Vaibhav Katta (25EC01049) and Maddela Sai Saketh Reddy (25EC01020)
+Course Instructor: Dr. Srinivas Boppu, Department of Electronics and Communication Engineering
 
 ## Files
 
