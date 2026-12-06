@@ -74,4 +74,3 @@ We checked it with a few different sets of inputs on both Slaves, and each side 
 
 - Transfers are fixed at 4 bits.
 - The Slaves just return whatever you set on the switches. They aren't models of a real device.
-- There's no simulation testbench in this repo.
